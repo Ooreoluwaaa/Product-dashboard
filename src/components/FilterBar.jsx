@@ -1,5 +1,3 @@
-import React from 'react';
-
 const FilterBar = ({ categories, selectedCategory, sortOrder, onCategoryChange, onSortChange }) => {
     return (
         <div style={{

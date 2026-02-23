@@ -1,7 +1,6 @@
-import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
-const Navbar = () => {
+const NavBar = () => {
     const location = useLocation();
 
     const isActive = (path) => {
@@ -61,4 +60,4 @@ const Navbar = () => {
     );
 };
 
-export default Navbar;
+export default NavBar;
